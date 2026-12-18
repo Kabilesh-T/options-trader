@@ -1,0 +1,6 @@
+{
+  "name": "options-trader",
+  "version": "0.1.0",
+  "description": "Skills for paper-trading $5-wide options credit spreads on QQQ, SPY, IWM and GLD with IBKR: scout, open a trade, check open trades, and market summaries.",
+  "author": { "name": "Kabilesh T" }
+}
