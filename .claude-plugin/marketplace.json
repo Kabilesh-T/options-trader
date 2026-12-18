@@ -1,0 +1,14 @@
+{
+  "name": "kabilesh-t-plugins",
+  "description": "Kabilesh T's Claude plugins",
+  "owner": {
+    "name": "Kabilesh T"
+  },
+  "plugins": [
+    {
+      "name": "options-trader",
+      "source": "./",
+      "description": "Skills for paper-trading $5-wide options credit spreads on QQQ, SPY, IWM and GLD with IBKR: scout, open a trade, check open trades, and market summaries."
+    }
+  ]
+}

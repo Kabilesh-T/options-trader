@@ -19,34 +19,32 @@ Needs the Interactive Brokers (IBKR) connector. The IBKR connector runs in revie
 - An Interactive Brokers **paper** account
 - The IBKR connector set up in Claude
 
-### 1. Get the code
+### 1. Install the plugin
+
+Run these in your terminal:
 
 ```bash
-git clone https://github.com/Kabilesh-T/options-trader.git
+claude plugin marketplace add Kabilesh-T/options-trader
+claude plugin install options-trader@kabilesh-t-plugins
 ```
 
-### 2. Load the plugin
+Or inside a Claude Code session:
 
-**Option A: load it as a plugin (recommended)**
-
-Start Claude Code with the plugin folder:
-
-```bash
-claude --plugin-dir ./options-trader
+```
+/plugin marketplace add Kabilesh-T/options-trader
+/plugin install options-trader@kabilesh-t-plugins
 ```
 
 The skills show up under the plugin name, for example `/options-trader:options-scout`.
 
-**Option B: copy the skills**
+### 2. Or load it from a local copy
 
-To have the skills in every session without the flag, copy them into your personal skills folder:
+Handy if you want to edit the skills:
 
 ```bash
-mkdir -p ~/.claude/skills
-cp -r options-trader/skills/* ~/.claude/skills/
+git clone https://github.com/Kabilesh-T/options-trader.git
+claude --plugin-dir ./options-trader
 ```
-
-Restart Claude Code after copying.
 
 ### 3. Connect IBKR
 
@@ -64,9 +62,9 @@ Ask Claude in plain words:
 ### Update
 
 ```bash
-cd options-trader && git pull
+claude plugin marketplace update kabilesh-t-plugins
 ```
 
-If you copied the skills (Option B), copy them again after pulling.
+If you use a local copy, run `git pull` in the folder instead.
 
 Paper trading only. Not financial advice.
